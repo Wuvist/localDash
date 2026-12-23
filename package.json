@@ -1,0 +1,11 @@
+{
+  "name": "local-dash",
+  "version": "0.1.0",
+  "description": "Lightweight local machine monitoring dashboard (AMD Strix Halo / Linux GPU, CPU, Unified Memory, LLM) powered by Bun",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch src/server.ts",
+    "test": "bun test"
+  }
+}
